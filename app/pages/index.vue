@@ -17,7 +17,7 @@ const isImageModalOpen = ref(false);
 const modalZoomed = ref(false);
 
 // TODO: replace with your real invite link
-const DISCORD_URL = "https://discord.gg/Gr629QXYd";
+const DISCORD_URL = "https://discord.gg/S5BWbBCd2P";
 
 // Google Form embed URL for the "Help shape MixDroid" section.
 // Paste the URL from Google Forms > Send > Embed (the one ending in ?embedded=true).
